@@ -1,0 +1,656 @@
+{
+  "vram_gb": 8.52,
+  "peak_vram_gb": 9.9,
+  "gsm_agg_tok_per_sec": 93.2,
+  "gsm_mean_think_toks": 1337.4,
+  "gsm_closed_rate": 0.4,
+  "gsm_full_acc": 0.6,
+  "gsm_budget_acc": {
+    "64": 0.2,
+    "128": 0.2,
+    "256": 0.4,
+    "512": 0.6
+  },
+  "gsm_budget_parse_rate": {
+    "64": 1.0,
+    "128": 1.0,
+    "256": 1.0,
+    "512": 1.0
+  },
+  "arc_mean_think_toks": 877.1,
+  "arc_closed_rate": 0.8,
+  "arc_full_acc": 0.8,
+  "arc_budget_acc": {
+    "64": 0.8,
+    "128": 0.8,
+    "256": 0.8
+  },
+  "squad2": {
+    "answerable": {
+      "lens": [
+        267,
+        1536,
+        349,
+        452,
+        476
+      ],
+      "closed": 4,
+      "mean_think_toks": 616.0
+    },
+    "unanswerable": {
+      "lens": [
+        1128,
+        1244,
+        938,
+        630,
+        1536
+      ],
+      "closed": 4,
+      "mean_think_toks": 1095.2
+    }
+  },
+  "gsm_records": [
+    {
+      "i": 0,
+      "gold": "18",
+      "think_toks": 1342,
+      "total_toks": 1536,
+      "closed": true,
+      "full_pred": "18",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "10",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "24",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "18",
+          "ok": true,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "18",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 1,
+      "gold": "3",
+      "think_toks": 679,
+      "total_toks": 830,
+      "closed": true,
+      "full_pred": "3",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "3",
+          "ok": true,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "3",
+          "ok": true,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "3",
+          "ok": true,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "3",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 2,
+      "gold": "70000",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "3",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "100000",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "100000",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "100000",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "70000",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 3,
+      "gold": "540",
+      "think_toks": 1262,
+      "total_toks": 1425,
+      "closed": true,
+      "full_pred": "540",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "540",
+          "ok": true,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "540",
+          "ok": true,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "540",
+          "ok": true,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "540",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 4,
+      "gold": "20",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "20",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "10",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "10",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "20",
+          "ok": true,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "20",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 5,
+      "gold": "64",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "3",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "60",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "52",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "52",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "40",
+          "ok": false,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 6,
+      "gold": "260",
+      "think_toks": 875,
+      "total_toks": 1115,
+      "closed": true,
+      "full_pred": "260",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "100",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "100",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "120",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "260",
+          "ok": true,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 7,
+      "gold": "160",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "10",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "100",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "100",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "100",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "100",
+          "ok": false,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 8,
+      "gold": "45",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "2",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "100",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "100",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "100",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "120",
+          "ok": false,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    },
+    {
+      "i": 9,
+      "gold": "460",
+      "think_toks": 1536,
+      "total_toks": 1536,
+      "closed": false,
+      "full_pred": "460",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "470",
+          "ok": false,
+          "toks": 64,
+          "forced": true
+        },
+        "128": {
+          "pred": "510",
+          "ok": false,
+          "toks": 128,
+          "forced": true
+        },
+        "256": {
+          "pred": "450",
+          "ok": false,
+          "toks": 256,
+          "forced": true
+        },
+        "512": {
+          "pred": "450",
+          "ok": false,
+          "toks": 512,
+          "forced": true
+        }
+      }
+    }
+  ],
+  "arc_records": [
+    {
+      "i": 0,
+      "gold": "C",
+      "think_toks": 720,
+      "closed": true,
+      "full_pred": "C",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "C",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "C",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "C",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 1,
+      "gold": "B",
+      "think_toks": 358,
+      "closed": true,
+      "full_pred": "B",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "B",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "B",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "B",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 2,
+      "gold": "C",
+      "think_toks": 848,
+      "closed": true,
+      "full_pred": "C",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "C",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "C",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "C",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 3,
+      "gold": "D",
+      "think_toks": 588,
+      "closed": true,
+      "full_pred": "D",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "D",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "D",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "D",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 4,
+      "gold": "D",
+      "think_toks": 1536,
+      "closed": false,
+      "full_pred": "A",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "C",
+          "ok": false,
+          "toks": 64
+        },
+        "128": {
+          "pred": "C",
+          "ok": false,
+          "toks": 128
+        },
+        "256": {
+          "pred": "C",
+          "ok": false,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 5,
+      "gold": "B",
+      "think_toks": 1536,
+      "closed": false,
+      "full_pred": "A",
+      "full_ok": false,
+      "budgets": {
+        "64": {
+          "pred": "D",
+          "ok": false,
+          "toks": 64
+        },
+        "128": {
+          "pred": "D",
+          "ok": false,
+          "toks": 128
+        },
+        "256": {
+          "pred": "D",
+          "ok": false,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 6,
+      "gold": "C",
+      "think_toks": 1254,
+      "closed": true,
+      "full_pred": "C",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "C",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "C",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "C",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 7,
+      "gold": "C",
+      "think_toks": 685,
+      "closed": true,
+      "full_pred": "C",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "C",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "C",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "C",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 8,
+      "gold": "B",
+      "think_toks": 785,
+      "closed": true,
+      "full_pred": "B",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "B",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "B",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "B",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    },
+    {
+      "i": 9,
+      "gold": "A",
+      "think_toks": 461,
+      "closed": true,
+      "full_pred": "A",
+      "full_ok": true,
+      "budgets": {
+        "64": {
+          "pred": "A",
+          "ok": true,
+          "toks": 64
+        },
+        "128": {
+          "pred": "A",
+          "ok": true,
+          "toks": 128
+        },
+        "256": {
+          "pred": "A",
+          "ok": true,
+          "toks": 256
+        }
+      }
+    }
+  ]
+}

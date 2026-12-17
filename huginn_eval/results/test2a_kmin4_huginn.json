@@ -1,0 +1,384 @@
+{
+  "fineweb_val": {
+    "auroc20_k4_to_16": {
+      "kl_voi": 0.7001,
+      "latent_diff": 0.5219,
+      "cosine": 0.5219,
+      "entropy": 0.6651,
+      "step_kl": 0.6972
+    },
+    "spearman_k4_to_16": {
+      "kl_voi": 0.2415,
+      "latent_diff": 0.0273,
+      "cosine": 0.0273,
+      "entropy": 0.1937,
+      "step_kl": 0.2576
+    },
+    "grid_4_8_16": {
+      "ks": [
+        4,
+        8,
+        16
+      ],
+      "fixed_k": {
+        "4": 3.34039,
+        "8": 2.95708,
+        "16": 2.88132
+      },
+      "at_k6": {
+        "kl_voi": 3.07021,
+        "latent_diff": 3.13749,
+        "cosine": 3.13746,
+        "entropy": 3.20922,
+        "step_kl": 3.1662,
+        "random": 3.22185
+      },
+      "at_k8": {
+        "kl_voi": 2.96163,
+        "latent_diff": 2.96001,
+        "cosine": 2.96001,
+        "entropy": 3.09438,
+        "step_kl": 3.05986,
+        "random": 3.13902
+      },
+      "at_k10": {
+        "kl_voi": 2.9199,
+        "latent_diff": 2.93358,
+        "cosine": 2.93358,
+        "entropy": 3.00609,
+        "step_kl": 2.98946,
+        "random": 3.06215
+      },
+      "at_k12": {
+        "kl_voi": 2.9021,
+        "latent_diff": 2.91253,
+        "cosine": 2.91253,
+        "entropy": 2.93945,
+        "step_kl": 2.93895,
+        "random": 2.99896
+      }
+    },
+    "grid_4_8_16_32": {
+      "ks": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "fixed_k": {
+        "4": 3.34039,
+        "8": 2.95708,
+        "16": 2.88132,
+        "32": 2.87797
+      },
+      "at_k6": {
+        "kl_voi": 3.07343,
+        "latent_diff": 3.13802,
+        "cosine": 3.13803,
+        "entropy": 3.27057,
+        "step_kl": 3.17654,
+        "random": 3.23705
+      },
+      "at_k8": {
+        "kl_voi": 2.96078,
+        "latent_diff": 2.98121,
+        "cosine": 2.98132,
+        "entropy": 3.21008,
+        "step_kl": 3.08411,
+        "random": 3.18197
+      },
+      "at_k10": {
+        "kl_voi": 2.93346,
+        "latent_diff": 2.93349,
+        "cosine": 2.93349,
+        "entropy": 3.15251,
+        "step_kl": 3.01922,
+        "random": 3.13944
+      },
+      "at_k12": {
+        "kl_voi": 2.91776,
+        "latent_diff": 2.9114,
+        "cosine": 2.9114,
+        "entropy": 3.09976,
+        "step_kl": 2.97531,
+        "random": 3.10068
+      }
+    }
+  },
+  "lambada": {
+    "n": 400,
+    "acc_grid_4_8_16": {
+      "ks": [
+        4,
+        8,
+        16
+      ],
+      "fixed_k": {
+        "4": 0.3075,
+        "8": 0.51,
+        "16": 0.5625
+      },
+      "at_k6": {
+        "kl_voi": 0.415,
+        "latent_diff": 0.415,
+        "cosine": 0.415,
+        "entropy": 0.39182,
+        "step_kl": 0.36443,
+        "random": 0.36904
+      },
+      "at_k8": {
+        "kl_voi": 0.49337,
+        "latent_diff": 0.50698,
+        "cosine": 0.50698,
+        "entropy": 0.44124,
+        "step_kl": 0.40061,
+        "random": 0.40046
+      },
+      "at_k10": {
+        "kl_voi": 0.52549,
+        "latent_diff": 0.5275,
+        "cosine": 0.52687,
+        "entropy": 0.49236,
+        "step_kl": 0.44703,
+        "random": 0.44586
+      },
+      "at_k12": {
+        "kl_voi": 0.54618,
+        "latent_diff": 0.54,
+        "cosine": 0.53875,
+        "entropy": 0.53046,
+        "step_kl": 0.48641,
+        "random": 0.4724
+      }
+    },
+    "ce_grid_4_8_16": {
+      "ks": [
+        4,
+        8,
+        16
+      ],
+      "fixed_k": {
+        "4": 3.49507,
+        "8": 2.34428,
+        "16": 2.03652
+      },
+      "at_k6": {
+        "kl_voi": 2.92763,
+        "latent_diff": 2.84848,
+        "cosine": 2.84848,
+        "entropy": 3.0759,
+        "step_kl": 3.24252,
+        "random": 3.14734
+      },
+      "at_k8": {
+        "kl_voi": 2.39427,
+        "latent_diff": 2.34869,
+        "cosine": 2.34869,
+        "entropy": 2.77377,
+        "step_kl": 3.01273,
+        "random": 2.89662
+      },
+      "at_k10": {
+        "kl_voi": 2.22626,
+        "latent_diff": 2.25435,
+        "cosine": 2.25529,
+        "entropy": 2.4975,
+        "step_kl": 2.75326,
+        "random": 2.668
+      },
+      "at_k12": {
+        "kl_voi": 2.13977,
+        "latent_diff": 2.16918,
+        "cosine": 2.17105,
+        "entropy": 2.27611,
+        "step_kl": 2.50538,
+        "random": 2.49317
+      }
+    },
+    "acc_grid_4_8_16_32": {
+      "ks": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "fixed_k": {
+        "4": 0.3075,
+        "8": 0.51,
+        "16": 0.5625,
+        "32": 0.545
+      },
+      "at_k6": {
+        "kl_voi": 0.41917,
+        "latent_diff": 0.4125,
+        "cosine": 0.4125,
+        "entropy": 0.37059,
+        "step_kl": 0.36071,
+        "random": 0.3615
+      },
+      "at_k8": {
+        "kl_voi": 0.4816,
+        "latent_diff": 0.497,
+        "cosine": 0.497,
+        "entropy": 0.39267,
+        "step_kl": 0.39715,
+        "random": 0.38284
+      },
+      "at_k10": {
+        "kl_voi": 0.51621,
+        "latent_diff": 0.52833,
+        "cosine": 0.52833,
+        "entropy": 0.42231,
+        "step_kl": 0.4228,
+        "random": 0.38866
+      },
+      "at_k12": {
+        "kl_voi": 0.5267,
+        "latent_diff": 0.545,
+        "cosine": 0.545,
+        "entropy": 0.44625,
+        "step_kl": 0.44853,
+        "random": 0.40971
+      }
+    },
+    "ce_grid_4_8_16_32": {
+      "ks": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "fixed_k": {
+        "4": 3.49507,
+        "8": 2.34428,
+        "16": 2.03652,
+        "32": 2.03118
+      },
+      "at_k6": {
+        "kl_voi": 2.91507,
+        "latent_diff": 2.86581,
+        "cosine": 2.86581,
+        "entropy": 3.21455,
+        "step_kl": 3.25034,
+        "random": 3.18714
+      },
+      "at_k8": {
+        "kl_voi": 2.43717,
+        "latent_diff": 2.40788,
+        "cosine": 2.40788,
+        "entropy": 3.01633,
+        "step_kl": 3.05306,
+        "random": 3.03348
+      },
+      "at_k10": {
+        "kl_voi": 2.24708,
+        "latent_diff": 2.2555,
+        "cosine": 2.2555,
+        "entropy": 2.88569,
+        "step_kl": 2.88116,
+        "random": 2.91381
+      },
+      "at_k12": {
+        "kl_voi": 2.20255,
+        "latent_diff": 2.1663,
+        "cosine": 2.1663,
+        "entropy": 2.72293,
+        "step_kl": 2.71217,
+        "random": 2.80354
+      }
+    }
+  },
+  "arc_challenge": {
+    "n": 300,
+    "acc_grid_4_8_16": {
+      "ks": [
+        4,
+        8,
+        16
+      ],
+      "fixed_k": {
+        "4": 0.28667,
+        "8": 0.35,
+        "16": 0.37667
+      },
+      "at_k6": {
+        "kl_voi": 0.30838,
+        "latent_diff": 0.30474,
+        "cosine": 0.30474,
+        "entropy": 0.30146,
+        "step_kl": 0.29885,
+        "random": 0.30333
+      },
+      "at_k8": {
+        "kl_voi": 0.31602,
+        "latent_diff": 0.33929,
+        "cosine": 0.33929,
+        "entropy": 0.31111,
+        "step_kl": 0.32227,
+        "random": 0.32018
+      },
+      "at_k10": {
+        "kl_voi": 0.33709,
+        "latent_diff": 0.35825,
+        "cosine": 0.35825,
+        "entropy": 0.32365,
+        "step_kl": 0.34438,
+        "random": 0.33234
+      },
+      "at_k12": {
+        "kl_voi": 0.3506,
+        "latent_diff": 0.37167,
+        "cosine": 0.37167,
+        "entropy": 0.34294,
+        "step_kl": 0.35953,
+        "random": 0.35291
+      }
+    },
+    "acc_grid_4_8_16_32": {
+      "ks": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "fixed_k": {
+        "4": 0.28667,
+        "8": 0.35,
+        "16": 0.37667,
+        "32": 0.36333
+      },
+      "at_k6": {
+        "kl_voi": 0.31,
+        "latent_diff": 0.30514,
+        "cosine": 0.30514,
+        "entropy": 0.29952,
+        "step_kl": 0.29341,
+        "random": 0.30323
+      },
+      "at_k8": {
+        "kl_voi": 0.31975,
+        "latent_diff": 0.33912,
+        "cosine": 0.33912,
+        "entropy": 0.30661,
+        "step_kl": 0.29882,
+        "random": 0.29891
+      },
+      "at_k10": {
+        "kl_voi": 0.32896,
+        "latent_diff": 0.35929,
+        "cosine": 0.35929,
+        "entropy": 0.31536,
+        "step_kl": 0.31421,
+        "random": 0.31803
+      },
+      "at_k12": {
+        "kl_voi": 0.33836,
+        "latent_diff": 0.37333,
+        "cosine": 0.37333,
+        "entropy": 0.32479,
+        "step_kl": 0.31987,
+        "random": 0.32687
+      }
+    }
+  }
+}

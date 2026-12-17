@@ -1,0 +1,135 @@
+{
+  "tau_voi": 0.3485,
+  "tau_eat": 0.427,
+  "voi_quantile": "0.45",
+  "tasks": {
+    "gsm8k_live": {
+      "live_kl_voi": {
+        "cap": 1024,
+        "acc": 0.8333,
+        "mean_think_toks": 608.0,
+        "mean_wall_sec": 55.5,
+        "total_wall_sec": 666.0
+      },
+      "fixed_budget": {
+        "cap": 608,
+        "acc": 0.8333,
+        "mean_think_toks": 595.9,
+        "mean_wall_sec": 54.68,
+        "total_wall_sec": 656.2
+      },
+      "live_eat_fork": {
+        "cap": 1024,
+        "acc": 0.8333,
+        "mean_think_toks": 554.7,
+        "mean_wall_sec": 52.61,
+        "total_wall_sec": 631.3
+      },
+      "full_qwen35": {
+        "cap": 1024,
+        "acc": 0.9167,
+        "mean_think_toks": 947.8,
+        "mean_wall_sec": 87.01,
+        "total_wall_sec": 1044.1
+      },
+      "live_kl_voi_speedup_vs_full": 1.57,
+      "live_kl_voi_speedup_vs_eat": 0.95
+    },
+    "math500_live_0shot": {
+      "live_kl_voi": {
+        "cap": 1024,
+        "acc": 0.4167,
+        "mean_think_toks": 693.3,
+        "mean_wall_sec": 63.6,
+        "total_wall_sec": 763.2
+      },
+      "fixed_budget": {
+        "cap": 693,
+        "acc": 0.3333,
+        "mean_think_toks": 693.0,
+        "mean_wall_sec": 63.62,
+        "total_wall_sec": 763.4
+      },
+      "live_eat_fork": {
+        "cap": 1024,
+        "acc": 0.3333,
+        "mean_think_toks": 773.3,
+        "mean_wall_sec": 72.71,
+        "total_wall_sec": 872.5
+      },
+      "full_qwen35": {
+        "cap": 1024,
+        "acc": 0.4167,
+        "mean_think_toks": 1024.0,
+        "mean_wall_sec": 93.67,
+        "total_wall_sec": 1124.0
+      },
+      "live_kl_voi_speedup_vs_full": 1.47,
+      "live_kl_voi_speedup_vs_eat": 1.14
+    },
+    "arc_live": {
+      "live_kl_voi": {
+        "cap": 1024,
+        "acc": 0.8333,
+        "mean_think_toks": 74.7,
+        "mean_wall_sec": 7.16,
+        "total_wall_sec": 86.0
+      },
+      "fixed_budget": {
+        "cap": 75,
+        "acc": 0.8333,
+        "mean_think_toks": 75.0,
+        "mean_wall_sec": 7.18,
+        "total_wall_sec": 86.2
+      },
+      "live_eat_fork": {
+        "cap": 1024,
+        "acc": 0.9167,
+        "mean_think_toks": 133.3,
+        "mean_wall_sec": 12.92,
+        "total_wall_sec": 155.0
+      },
+      "full_qwen35": {
+        "cap": 1024,
+        "acc": 1.0,
+        "mean_think_toks": 635.4,
+        "mean_wall_sec": 58.42,
+        "total_wall_sec": 701.0
+      },
+      "live_kl_voi_speedup_vs_full": 8.16,
+      "live_kl_voi_speedup_vs_eat": 1.8
+    },
+    "squad2_unans_live": {
+      "live_kl_voi": {
+        "cap": 1024,
+        "acc": 0.6,
+        "mean_think_toks": 345.6,
+        "mean_wall_sec": 32.21,
+        "total_wall_sec": 322.1
+      },
+      "fixed_budget": {
+        "cap": 346,
+        "acc": 0.5,
+        "mean_think_toks": 346.0,
+        "mean_wall_sec": 32.03,
+        "total_wall_sec": 320.3
+      },
+      "live_eat_fork": {
+        "cap": 1024,
+        "acc": 0.6,
+        "mean_think_toks": 436.5,
+        "mean_wall_sec": 41.38,
+        "total_wall_sec": 413.8
+      },
+      "full_qwen35": {
+        "cap": 1024,
+        "acc": 0.3,
+        "mean_think_toks": 874.8,
+        "mean_wall_sec": 80.97,
+        "total_wall_sec": 809.7
+      },
+      "live_kl_voi_speedup_vs_full": 2.51,
+      "live_kl_voi_speedup_vs_eat": 1.28
+    }
+  }
+}
