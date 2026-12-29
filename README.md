@@ -2,7 +2,7 @@
 
 Code, raw result logs, and reproduction scripts for early-stopping reasoning models and looped-depth transformers using a small mid-layer `KL-VOI` probe.
 
-- **Writeup:** https://nafty.is-a.dev/posts/kl-voi/
+- **Writeup:** https://naft.ing/posts/kl-voi/
 - **Probe weights (Qwen3.5-4B & Huginn-3.5B):** https://huggingface.co/Nafty/kl-voi-probes
 
 ## What's in here
